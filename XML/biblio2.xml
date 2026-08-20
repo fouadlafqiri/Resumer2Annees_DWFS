@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<biblio xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="biblio2.xsd">
+
+    <etudiant nom="LAFQIRI" prenom="Fouad" age="21">
+        <livre id="1"
+               titre="XML et XSD"
+               dateEmpreint="2026-02-10T10:30:00"
+               rendu="Non"/>
+               
+        <livre id="2"
+               titre="Programmation Web"
+               dateEmpreint="2026-02-05T14:00:00"
+               rendu="Oui"/>
+    </etudiant>
+
+    <etudiant nom="Karim" prenom="Ali">
+        <livre id="3"
+               titre="Base de Données"
+               dateEmpreint="2026-02-01T09:15:00"/>
+    </etudiant>
+
+</biblio>

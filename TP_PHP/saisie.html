@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription</title>
+</head>
+<body>
+    <form action="ajout.php" method="post">
+
+        <label for="">Nom:</label>
+        <input type="text" placeholder="Nom..." name="nom" required>
+
+        <label for="">Prenom:</label>
+        <input type="text" placeholder="Prenom..." name="prenom" required>
+
+        <label for="">Email:</label>
+        <input type="email" placeholder="Email..." name="email" required>
+
+        <button name="btn" value="send">Envoyer</button>
+
+    </form>
+    <style>
+        body{
+            background-color: rgb(68, 68, 163);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        form{
+            width: 600px;
+            height: 400px;
+            position: relative;
+            top: 300px;
+            display: flex;
+            flex-direction: column;
+            background-color: rgb(137, 137, 227);
+            padding: 10px;
+            align-items: center;
+            justify-content: center ;
+            gap: 15px;
+            border-radius: 10px;
+        }
+
+        form label{
+            font-size: x-large;
+            color: rgb(20, 20, 67);
+        }
+        
+        form input{
+            padding: 10px;
+            width: 400px;
+            height: 30px;
+            border-radius: 20px;
+            border: none;
+            outline: none;
+            box-shadow: 5px 5px 5px black;
+        }
+
+        form button{
+            width: 300px;
+            font-size: x-large;
+            padding: 20px;
+            border-radius: 20px;
+            background-color: rgb(65, 65, 97);
+            border: none;
+            box-shadow: 2px 2px 2px black;
+        }
+
+        form button:hover{
+            width: 300px;
+            border-radius: 20px;
+            background-color: rgb(108, 98, 173);
+        }
+    </style>
+</body>
+</html>

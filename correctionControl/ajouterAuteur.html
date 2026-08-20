@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+    <main class="container">
+        <div class="row">
+            <h1>Ajouter un auteur</h1>
+
+            <form action="ajouterAuteur.php" method="post" class="form">
+
+                <div class="form-control">
+                    <label for="name">Nom :</label>
+                    <input type="text" name="name" id="name" placeholder="Votre Nom" required>
+                </div>
+
+                <div class="form-control">
+                    <label for="prenom">Prénom :</label>
+                    <input type="text" name="prenom" id="prenom" placeholder="Votre prénom" required>
+                </div>
+
+                <div class="form-control">
+                    <label for="email">Email :</label>
+                    <input type="email" name="email" id="email" required>
+                </div>
+
+                <div class="form-control">
+                    <input type="submit" name="submit" value="Ajouter">
+                </div>
+
+            </form>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+    "user1":{
+        "name " : "fouad",
+        "prenom" : "fouad",
+        "dateNaissance" : "12/12/12",
+        "les metiers" :[
+            "html" ,"css" , "php" , "sql","java"
+        ],
+        "infos" : {
+            "Ville" : "Casablanca",
+            "Classe" : "1er annee Developement web full stack",
+            "URL" : "https//:fouadfaqiri.ma",
+            "Github" : "fouadfqiri" 
+        }
+    }
+    
+}

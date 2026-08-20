@@ -1,0 +1,10 @@
+<!ELEMENT biblio (etudiant+)>
+<!ELEMENT etudiant (livre+)>
+<!ATTLIST etudiant nom NMTOKEN #REQUIRED>
+<!ATTLIST etudiant prenom NMTOKEN #REQUIRED>
+<!ATTLIST etudiant age NMTOKEN #REQUIRED>
+<!ELEMENT livre EMPTY>
+<!ATTLIST livre id NMTOKEN #REQUIRED>
+<!ATTLIST livre titre CDATA #REQUIRED>
+<!ATTLIST livre dateEmpreint NMTOKEN #REQUIRED>
+<!ATTLIST livre rendu NMTOKEN #REQUIRED>

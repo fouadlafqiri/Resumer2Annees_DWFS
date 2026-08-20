@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+    <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+<xs:element name="operateur">
+    <xs:complexType>
+        <xs:sequence>
+            <xs:element name="client" maxOccurs="unbounded"> 
+                <xs:complexType>
+                    <xs:sequence>
+                        <xs:element name="abonnement" maxOccurs="unbounded">
+                            <xs:complexType>
+                                <xs:sequence>
+                                    <xs:element name="facture" maxOccurs="unbounded">
+                                        <xs:complexType>
+                                            <xs:attribute name="numFact" type="xs:int" ></xs:attribute>
+                                            <xs:attribute name="dateFact" type="xs:date" ></xs:attribute>
+                                            <xs:attribute name="montant" type="xs:float" ></xs:attribute>
+                                            <xs:attribute name="reglee" default="Non">
+                                                <xs:simpleType>
+                                                    <xs:restriction base="xs:string">
+                                                        <xs:enumeration value="Oui"/>
+                                                        <xs:enumeration value="Non"/>   
+                                                    </xs:restriction>
+                                                </xs:simpleType>    
+                                            </xs:attribute>
+                                        </xs:complexType>
+                                    </xs:element>
+                                </xs:sequence>
+                                <xs:attribute name="num" type="xs:int" use="required"></xs:attribute>
+                                <xs:attribute name="type">
+                                    <xs:simpleType>
+                                        <xs:restriction base="xs:string">
+                                            <xs:enumeration value="GSM"></xs:enumeration>
+                                            <xs:enumeration value="FIXE"></xs:enumeration>
+                                        </xs:restriction>
+                                    </xs:simpleType>
+                                </xs:attribute>
+                                <xs:attribute name="dateAb" type="xs:date" use="required"></xs:attribute>
+                            </xs:complexType>
+                        </xs:element>
+                    </xs:sequence>
+                    <xs:attribute name="code" type="xs:int" use="required"></xs:attribute>
+                    <xs:attribute name="nom" type="xs:string" use="required"></xs:attribute>
+                </xs:complexType>
+            </xs:element>
+        </xs:sequence>
+    </xs:complexType>
+</xs:element>
+</xs:schema>

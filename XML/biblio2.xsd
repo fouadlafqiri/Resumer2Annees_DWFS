@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <xs:element name="biblio">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="etudiant" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="livre" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:attribute name="id" type="xs:int" use="required"/> 
+                                    <xs:attribute name="titre" type="xs:string" use="required"/>
+                                    <xs:attribute name="dateEmpreint" type="xs:dateTime" use="required"/>
+                                    <xs:attribute name="rendu" default="Non">
+                                        <xs:simpleType>
+                                            <xs:restriction base="xs:string">
+                                                <xs:enumeration value="Oui"></xs:enumeration>
+                                                <xs:enumeration value="Non"></xs:enumeration>
+                                            </xs:restriction>
+                                        </xs:simpleType>
+                                    </xs:attribute>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="nom" type="xs:string" use="required"/>
+                        <xs:attribute name="prenom" type="xs:string" use="required"/>
+                        <xs:attribute name="age" default="20">
+                            <xs:simpleType>
+                                <xs:restriction base="xs:int">
+                                    <xs:minInclusive value="18"/>
+                                    <xs:maxInclusive value="70"/>
+                                </xs:restriction>
+                            </xs:simpleType>
+                        </xs:attribute>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+        
+    </xs:element>
+
+</xs:schema>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<operateur xmlns:xs="http://www.w3.org/2001/XMLSchema-instance"
+        xs:noNamespaceSchemaLocation="operateur.xsd">
+
+<client code="1" nom="hassouni">
+    <abonnement num="123" type="GSM" dateAb="2023-01-01">
+        <facture numFact="1" dateFact="2023-01-01" montant="100.0" reglee="Oui"/>
+        <facture numFact="2" dateFact="2023-01-01" montant="100.0" reglee="Non"/>
+        <facture numFact="3" dateFact="2023-01-01" montant="100.0" reglee="Oui"/>
+    </abonnement>
+</client>
+<client code="2" nom="hassouni">
+    <abonnement num="124" type="FIXE" dateAb="2023-01-01">
+        <facture numFact="1" dateFact="2023-01-01" montant="100.0" reglee="Oui"/>
+        <facture numFact="2" dateFact="2023-01-01" montant="100.0" reglee="Oui"/>
+        <facture numFact="3" dateFact="2023-01-01" montant="100.0" reglee="Oui"/>
+    </abonnement>
+</client>
+<client code="3" nom="hassouni">
+    <abonnement num="125" type="FIXE" dateAb="2023-01-01">
+        <facture numFact="1" dateFact="2023-01-01" montant="100.0" reglee="Oui"/>
+        <facture numFact="2" dateFact="2023-01-01" montant="100.0" reglee="Oui"/>
+        <facture numFact="3" dateFact="2023-01-01" montant="100.0" reglee="Oui"/>
+    </abonnement>
+</client>
+<client code="2" nom="hassouni">
+    <abonnement num="124" type="FIXE" dateAb="2023-01-01">
+        <facture numFact="1" dateFact="2034-01-01" montant="100.0" reglee="Oui"/>
+        <facture numFact="2" dateFact="2026-01-01" montant="100.0" reglee="Oui"/>
+        <facture numFact="3" dateFact="2028-01-01" montant="100.0" reglee="Oui"/>
+    </abonnement>
+</client>
+</operateur>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="biblio.xsl"?>
+<!DOCTYPE biblio SYSTEM "biblio.dtd">
+<biblio>
+    <etudiant nom="lafqiri" prenom="fouad" age="21">
+        <livre id="1" titre="the poor man" dateEmpreint="right now" />
+        <livre id="2" titre="the rich man" dateEmpreint="2026-2-1" />
+    </etudiant>
+    <etudiant nom="nana" prenom="hanane" age="20">
+        <livre id="3" titre="nana" dateEmpreint="2026-1-1" />
+    </etudiant>
+</biblio>

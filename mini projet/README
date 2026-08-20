@@ -1,0 +1,18 @@
+############################## L'UTILISATION DE L'APPLICATION ##############################
+
+
+Pour utilisation le programme juste utiliser la meme base de donnes "todo_app" 
+
+La page public/index.php la page d'entre de programme 
+
+
+DATABASE_HOST :: localhost
+DATABASE_NAME :: todo_app
+DATABASE_USER :: root
+DATABASE_PASSWORD :: ''
+
+Le programme progammer Par : Fouad LAFQIRI Etudiant de 2eme annee Developement web full stack
+
+
+
+

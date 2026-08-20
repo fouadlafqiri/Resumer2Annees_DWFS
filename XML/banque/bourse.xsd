@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xsl:stylesheet version="1.0"
+xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+
+<xsl:output method="html" encoding="UTF-8" indent="yes"/>
+
+<xsl:template match="/">
+
+<html>
+<head>
+<title>Cotations des banques</title>
+
+<style>
+    table {
+    border-collapse: collapse;
+    width: 50%;
+    }
+
+    th, td {
+    border: 1px solid black;
+    padding: 5px;
+    text-align: center;
+    }
+
+    th {
+    background-color: lightgray;
+    }
+</style>
+
+</head>
+
+<body>
+
+<h2>Cotations des sociétés de type Banque :</h2>
+
+<xsl:for-each select="bourse/societe[@type='banque']">
+
+<p>
+<b>CODE SOCIETE :</b>
+<xsl:value-of select="codeSociete"/>
+</p>
+
+<p>
+<b>NOM SOCIETE :</b>
+<xsl:value-of select="nomSociete"/>
+</p>
+
+<h3>Cotations :</h3>
+
+<table>
+
+<tr>
+<th>Num cotation</th>
+<th>Date Cotation</th>
+<th>VAL ACTION</th>
+</tr>
+
+<xsl:for-each select="cotations/cotation">
+
+<tr>
+
+<td>
+<xsl:value-of select="@num"/>
+</td>
+
+<td>
+<xsl:value-of select="@dateCotation"/>
+</td>
+
+<td>
+<xsl:value-of select="@valeur"/>
+</td>
+
+</tr>
+
+</xsl:for-each>
+
+<tr>
+<td colspan="2">
+<b>Moyenne des cotations</b>
+</td>
+
+<td>
+<xsl:value-of select="format-number(sum(cotations/cotation/@valeur) div count(cotations/cotation), '0.00')"/>
+</td>
+
+</tr>
+
+</table>
+
+</xsl:for-each>
+
+<br/>
+
+<p>
+Nombre total de sociétés :
+<xsl:value-of select="count(bourse/societe)"/>
+</p>
+
+<p>
+Nombre de sociétés de type banque :
+<xsl:value-of select="count(bourse/societe[@type='banque'])"/>
+</p>
+
+<p>
+Nombre total de sociétés de type assurance :
+<xsl:value-of select="count(bourse/societe[@type='assurance'])"/>
+</p>
+
+</body>
+
+</html>
+
+</xsl:template>
+
+</xsl:stylesheet>

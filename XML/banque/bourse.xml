@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="bourse.xsl"?>
+<bourse xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="bourse.xsd">
+    
+    <societe type="Technologie">
+        <codeSociete>TECH001</codeSociete>
+        <nomSociete>TechCorp SA</nomSociete>
+        <dateIntroduction>2020-03-15</dateIntroduction>
+        <cotations>
+            <cotation num="1" dateCotation="2024-01-15" valeurCotation="125.50"/>
+            <cotation num="2" dateCotation="2024-01-16" valeurCotation="127.80"/>
+            <cotation num="3" dateCotation="2024-01-17" valeurCotation="126.30"/>
+        </cotations>
+    </societe>
+
+</bourse>

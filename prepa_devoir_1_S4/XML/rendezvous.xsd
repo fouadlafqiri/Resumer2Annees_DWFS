@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="journee">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="medecin">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="nom" type="xs:string"/>
+                            <xs:element name="prenom" type="xs:string"/>
+                            <xs:element name="specialite" type="xs:string"/>
+                            <xs:element name="service" type="xs:string"/>
+                        </xs:sequence>
+                        <xs:attribute name="idMedecin" type="xs:string"/>
+                    </xs:complexType>
+                </xs:element>
+                <xs:element name="rendezvous">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="patient">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="nom" type="xs:string"/>
+                                        <xs:element name="prenom" type="xs:string"/>
+                                        <xs:element name="couvertureSocial">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:string">
+                                                    <xs:enumeration value="CNSS"></xs:enumeration>
+                                                    <xs:enumeration value="RAMED"></xs:enumeration>
+                                                </xs:restriction>
+                                                </xs:simpleType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="idPatient" type="xs:int"/>
+                                </xs:complexType>
+                            </xs:element>
+                            <xs:element name="etat">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:enumeration value="en cours"></xs:enumeration>
+                                        <xs:enumeration value="Pris en charge"></xs:enumeration>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="idRendezvous" type="xs:int"/>
+                    </xs:complexType>
+                     
+                </xs:element>
+            </xs:sequence>
+                <xs:attribute name="date" type="xs:date"/>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>
